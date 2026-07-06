@@ -1,0 +1,2 @@
+https://customerchurnpredictaiclassificationmlalgorithm.streamlit.app/
+https://github.com/sfk2021/CustomerChurnPredictAIClassificationML
